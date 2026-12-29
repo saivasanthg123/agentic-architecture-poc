@@ -1,0 +1,38 @@
+[
+  {
+    "id": "DOC001",
+    "title": "General Employee Travel Policy",
+    "content": "Synthetic travel policy applicable to employees across the organization.",
+    "audience_group": "any",
+    "job_level": "any",
+    "company": "any",
+    "country": "india"
+  },
+  {
+    "id": "DOC002",
+    "title": "Manager Travel Approval Policy",
+    "content": "Synthetic policy describing travel approval responsibilities for managers.",
+    "audience_group": "manager",
+    "job_level": "any",
+    "company": "ramboll gruppen a/s",
+    "country": "norway"
+  },
+  {
+    "id": "DOC003",
+    "title": "Management Consulting Expense Policy",
+    "content": "Synthetic expense reimbursement rules for management consulting employees.",
+    "audience_group": "any",
+    "job_level": "any",
+    "company": "ramboll management consulting a/s",
+    "country": "poland"
+  },
+  {
+    "id": "DOC004",
+    "title": "Manager Benefits Policy",
+    "content": "Synthetic benefits policy intended for managers.",
+    "audience_group": "manager",
+    "job_level": "any",
+    "company": "any",
+    "country": "india"
+  }
+]

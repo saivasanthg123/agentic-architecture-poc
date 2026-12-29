@@ -1,0 +1,26 @@
+{
+  "EMP001": {
+    "name": "Alice",
+    "job_level": "L3",
+    "role": "Employee",
+    "audience_group": "employee",
+    "company": "ramboll management consulting a/s",
+    "country": "india"
+  },
+  "EMP002": {
+    "name": "Bob",
+    "job_level": "L5",
+    "role": "Manager",
+    "audience_group": "manager",
+    "company": "ramboll gruppen a/s",
+    "country": "norway"
+  },
+  "EMP003": {
+    "name": "Diana",
+    "job_level": "L7",
+    "role": "Manager",
+    "audience_group": "manager",
+    "company": "ramboll management consulting a/s",
+    "country": "poland"
+  }
+}
