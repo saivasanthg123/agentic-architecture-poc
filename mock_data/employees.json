@@ -1,26 +1,42 @@
 {
   "EMP001": {
     "name": "Alice",
-    "job_level": "L3",
-    "role": "Employee",
-    "audience_group": "employee",
-    "company": "ramboll management consulting a/s",
-    "country": "india"
+    "role": "staff",
+    "job_level": "L5",
+    "company": "ramboll gruppen a/s",
+    "country": "norway",
+    "manager_id": "EMP002"
   },
   "EMP002": {
     "name": "Bob",
-    "job_level": "L5",
-    "role": "Manager",
-    "audience_group": "manager",
+    "role": "manager",
+    "job_level": "L6",
     "company": "ramboll gruppen a/s",
-    "country": "norway"
+    "country": "norway",
+    "manager_id": "EMP003"
   },
   "EMP003": {
-    "name": "Diana",
+    "name": "Charlie",
+    "role": "manager",
     "job_level": "L7",
-    "role": "Manager",
-    "audience_group": "manager",
+    "company": "ramboll gruppen a/s",
+    "country": "norway",
+    "manager_id": null
+  },
+  "EMP004": {
+    "name": "Diana",
+    "role": "staff",
+    "job_level": "L5",
     "company": "ramboll management consulting a/s",
-    "country": "poland"
+    "country": "india",
+    "manager_id": "EMP005"
+  },
+  "EMP005": {
+    "name": "Edward",
+    "role": "manager",
+    "job_level": "L7",
+    "company": "ramboll management consulting a/s",
+    "country": "india",
+    "manager_id": null
   }
 }

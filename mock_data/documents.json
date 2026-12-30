@@ -1,38 +1,65 @@
 [
   {
     "id": "DOC001",
-    "title": "General Employee Travel Policy",
-    "content": "Synthetic travel policy applicable to employees across the organization.",
+    "title": "L5 Staff Travel Policy",
+    "content": "Synthetic travel allowance policy for L5 employees in Norway.",
     "audience_group": "any",
-    "job_level": "any",
-    "company": "any",
-    "country": "india"
+    "job_level": "L5",
+    "company": "ramboll gruppen a/s",
+    "country": "norway"
   },
   {
     "id": "DOC002",
-    "title": "Manager Travel Approval Policy",
-    "content": "Synthetic policy describing travel approval responsibilities for managers.",
+    "title": "L6 Manager Travel Policy",
+    "content": "Synthetic travel allowance policy for L6 managers in Norway.",
     "audience_group": "manager",
-    "job_level": "any",
+    "job_level": "L6",
     "company": "ramboll gruppen a/s",
     "country": "norway"
   },
   {
     "id": "DOC003",
-    "title": "Management Consulting Expense Policy",
-    "content": "Synthetic expense reimbursement rules for management consulting employees.",
-    "audience_group": "any",
-    "job_level": "any",
-    "company": "ramboll management consulting a/s",
-    "country": "poland"
+    "title": "L7 Manager Benefits Policy",
+    "content": "Synthetic benefits policy for L7 managers in Norway.",
+    "audience_group": "manager",
+    "job_level": "L7",
+    "company": "ramboll gruppen a/s",
+    "country": "norway"
   },
   {
     "id": "DOC004",
-    "title": "Manager Benefits Policy",
-    "content": "Synthetic benefits policy intended for managers.",
-    "audience_group": "manager",
-    "job_level": "any",
-    "company": "any",
+    "title": "L5 Staff Expense Policy India",
+    "content": "Synthetic expense reimbursement policy for L5 employees in India.",
+    "audience_group": "any",
+    "job_level": "L5",
+    "company": "ramboll management consulting a/s",
     "country": "india"
+  },
+  {
+    "id": "DOC005",
+    "title": "L7 Manager Benefits Policy India",
+    "content": "Synthetic manager benefits policy for L7 employees in India.",
+    "audience_group": "manager",
+    "job_level": "L7",
+    "company": "ramboll management consulting a/s",
+    "country": "india"
+  },
+  {
+    "id": "DOC006",
+    "title": "L5 Travel Policy Poland",
+    "content": "Synthetic L5 travel policy for employees in Poland.",
+    "audience_group": "any",
+    "job_level": "L5",
+    "company": "ramboll gruppen a/s",
+    "country": "poland"
+  },
+  {
+    "id": "DOC007",
+    "title": "L6 Manager Travel Policy Poland",
+    "content": "Synthetic L6 manager travel policy for Poland.",
+    "audience_group": "manager",
+    "job_level": "L6",
+    "company": "ramboll gruppen a/s",
+    "country": "poland"
   }
 ]
